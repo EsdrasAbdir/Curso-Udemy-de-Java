@@ -1,4 +1,4 @@
-package escrevendo_e_formatando_tipo_double;
+package _02_escrevendo_e_formatando_tipo_double;
 import java.util.Locale;
 public class Main {
     public static void main(String[] args){
