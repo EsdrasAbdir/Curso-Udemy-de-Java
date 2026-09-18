@@ -1,4 +1,4 @@
-package _08_exercicios_do_que_foi_aprendido._01_atividade;
+package _01_estrutura_sequencial._08_exercicios_do_que_foi_aprendido._01_atividade;
 
 import java.util.Scanner;
 
