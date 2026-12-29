@@ -1,4 +1,4 @@
-package _03_estrutura_repetitiva._03_exercicios_da_estrutura_para._08_estrutura_faca_enquanto;
+package _03_estrutura_repetitiva._04_estrutura_faca_enquanto;
 
 import java.util.Locale;
 import java.util.Scanner;
